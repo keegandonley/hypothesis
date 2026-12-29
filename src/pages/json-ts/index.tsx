@@ -3,6 +3,7 @@ import styles from "@/styles/json-ts.module.css";
 import { Badge, Button, CopyButton, PageLayout, Panel, PanelHeader, PanelBody, PermalinkRow } from "@/components/ui";
 import { jsonToTs } from "@/lib/json-ts";
 import { useUrlSync } from "@/lib/useUrlSync";
+import { RelatedTools } from "@/components/RelatedTools";
 
 export default function JsonTsPage(): React.ReactNode {
   const { replaceUrl, replaceUrlNow } = useUrlSync();
@@ -118,6 +119,12 @@ export default function JsonTsPage(): React.ReactNode {
         h1="JSON → TypeScript"
         tagline="Convert a JSON sample into TypeScript interface definitions"
       >
+        <RelatedTools
+          items={[
+            { href: "/json-schema", label: "JSON Schema validator" },
+            { href: "/csv-json", label: "CSV ↔ JSON" },
+          ]}
+        />
 
       <div className={styles.panels}>
         <Panel>

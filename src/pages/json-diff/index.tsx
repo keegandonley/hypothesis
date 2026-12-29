@@ -3,6 +3,7 @@ import styles from "@/styles/json-diff.module.css";
 import { Badge, Button, CopyButton, PageLayout, PermalinkRow } from "@/components/ui";
 import { jsonDiff, DIFF_LABELS, formatValue, type DiffType, type DiffEntry } from "@/lib/json-diff";
 import { useUrlSync } from "@/lib/useUrlSync";
+import { RelatedTools } from "@/components/RelatedTools";
 
 export default function JsonDiffPage(): React.ReactNode {
   const { replaceUrl, replaceUrlNow } = useUrlSync();
@@ -152,6 +153,12 @@ export default function JsonDiffPage(): React.ReactNode {
         h1="JSON Diff"
         tagline="Compare two JSON structures and highlight structural differences"
       >
+        <RelatedTools
+          items={[
+            { href: "/json-schema", label: "JSON Schema validator" },
+            { href: "/csv-json", label: "CSV ↔ JSON" },
+          ]}
+        />
 
       <div className={styles.body}>
         <div className={styles.inputs}>

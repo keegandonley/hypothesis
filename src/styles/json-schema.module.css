@@ -1,0 +1,3 @@
+.page {
+  composes: toolPage from "./primitives.module.css";
+}

@@ -3,6 +3,7 @@ import styles from "@/styles/pretty-print.module.css";
 import { Badge, CopyButton, PageLayout, Panel, PanelHeader, PanelBody, PermalinkRow } from "@/components/ui";
 import { URL_LIMIT, formatJson } from "@/lib/pretty-print";
 import { useUrlSync } from "@/lib/useUrlSync";
+import { RelatedTools } from "@/components/RelatedTools";
 
 export default function PrettyPrintPage(): React.ReactNode {
   const { replaceUrl, replaceUrlNow } = useUrlSync();
@@ -77,6 +78,12 @@ export default function PrettyPrintPage(): React.ReactNode {
         h1="Pretty Print"
         tagline="Format and validate JSON"
       >
+        <RelatedTools
+          items={[
+            { href: "/json-schema", label: "JSON Schema validator" },
+            { href: "/csv-json", label: "CSV ↔ JSON" },
+          ]}
+        />
 
       <div className={styles.panels}>
         <Panel>

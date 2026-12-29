@@ -9,6 +9,8 @@ https://hypothesis.sh/datasets/periodic_table/26
 https://hypothesis.sh/datasets/periodic_table/fe
 ```
 
+To try the periodic table data in your browser, open the [JSON Schema validator](/json-schema) or [CSV ↔ JSON converter](/csv-json) and choose **Load dataset example**. Both tools load a small, attributed sample of the records.
+
 ## Endpoints
 
 | Path                     | Returns                                                    |

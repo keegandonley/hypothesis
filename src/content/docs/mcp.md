@@ -6,6 +6,8 @@ Connect coding agents to hypothesis.sh for mobile push notifications and webhook
 
 The hypothesis.sh MCP (Model Context Protocol) server lets AI coding agents send push notifications to your iOS device and test webhook integrations. Agents can create webhook sessions, receive HTTP requests, and verify delivery - all through natural language commands.
 
+Have a recorded `tools/list` result instead? Open the [MCP fixture inspector](/mcp-fixture) to browse the available tools and their schemas locally.
+
 ## Configuration
 
 Add the hypothesis MCP server to your agent's configuration:

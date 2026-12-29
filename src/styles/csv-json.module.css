@@ -1,0 +1,24 @@
+.page {
+  composes: toolPage from "./primitives.module.css";
+}
+
+.preview {
+  overflow: auto;
+  max-height: 24rem;
+}
+
+.preview table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.preview th,
+.preview td {
+  max-width: 270px;
+  border: 1px solid var(--border);
+  padding: var(--space-2);
+  vertical-align: top;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
