@@ -3,6 +3,7 @@ import styles from "@/styles/json-yaml.module.css";
 import { Badge, Button, CopyButton, PageLayout, Panel, PanelHeader, PanelBody, PermalinkRow } from "@/components/ui";
 import { dump, load } from "js-yaml";
 import { useUrlSync } from "@/lib/useUrlSync";
+import { RelatedTools } from "@/components/RelatedTools";
 
 export default function JsonYamlPage(): React.ReactNode {
   const { replaceUrl, replaceUrlNow } = useUrlSync();
@@ -124,6 +125,12 @@ export default function JsonYamlPage(): React.ReactNode {
         h1="JSON ↔ YAML"
         tagline="Convert between JSON and YAML with live bidirectional sync."
       >
+        <RelatedTools
+          items={[
+            { href: "/json-schema", label: "JSON Schema validator" },
+            { href: "/csv-json", label: "CSV ↔ JSON" },
+          ]}
+        />
 
       <div className={styles.panels}>
         <Panel>

@@ -1,0 +1,16 @@
+.editor {
+  composes: editor from "../../styles/primitives.module.css";
+  min-height: 250px;
+  resize: vertical;
+}
+
+.editor:focus-visible,
+.dragging {
+  outline: 1px solid var(--accent);
+  outline-offset: -1px;
+}
+
+.error {
+  color: var(--warning);
+  margin: var(--space-2) var(--panel-padding-inline);
+}

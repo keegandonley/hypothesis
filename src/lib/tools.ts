@@ -433,9 +433,49 @@ export const experiments: ExperimentItem[] = [
     href: "/httptest",
     docsHref: "/docs/httptest",
   },
+  {
+    kind: "experiment",
+    id: "EXP-013",
+    name: "mcp fixture inspector",
+    description:
+      "Inspect recorded MCP JSON-RPC messages, tools/list fixtures, and input and output schemas without connecting to a server.",
+    href: "/mcp-fixture",
+    docsHref: "/docs/mcp-fixture",
+    allowMultipleInstances: true,
+  },
 ];
 
 export const tools: ToolItem[] = [
+  {
+    kind: "tool",
+    name: "json schema validator",
+    description:
+      "Validate JSON against a Draft 2020-12 schema in your browser and see errors by JSON Pointer.",
+    href: "/json-schema",
+    docsHref: "/docs/json-schema",
+    tags: ["web"],
+    allowMultipleInstances: true,
+  },
+  {
+    kind: "tool",
+    name: "mobile app links inspector",
+    description:
+      "Inspect Apple Universal Links (AASA) and Android App Links (assetlinks.json) association files locally.",
+    href: "/app-links",
+    docsHref: "/docs/app-links",
+    tags: ["web", "mobile"],
+    allowMultipleInstances: true,
+  },
+  {
+    kind: "tool",
+    name: "csv ↔ json",
+    description:
+      "Convert CSV to JSON and JSON to CSV locally with delimiter and header controls, a table preview, and download.",
+    href: "/csv-json",
+    docsHref: "/docs/csv-json",
+    tags: ["conversion", "text", "web"],
+    allowMultipleInstances: true,
+  },
   {
     kind: "tool",
     name: "base64",

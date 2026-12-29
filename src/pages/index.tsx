@@ -417,6 +417,13 @@ export default function HomePage({
             >
               enter work mode
             </Link>
+            {" · "}
+            <Link
+              href="/docs/datasets"
+              className={`${styles.docsLink} ${styles.taglineLink}`}
+            >
+              sample datasets
+            </Link>
           </p>
         </header>
 
